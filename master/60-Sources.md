@@ -2,9 +2,9 @@
 document_id: school_computer_science_de:quellenverzeichnis
 series_id: school_computer_science_de:_index
 series_part: 54
-document_version: 1.0.3
+document_version: 1.0.4
 created: '2026-11-22'
-updated: '2026-11-27'
+updated: '2026-11-29'
 title: Quellenverzeichnis
 author: Stephan Kühn
 document_type: Quellenverzeichnis
@@ -85,3 +85,10 @@ Die folgenden Belege ergänzen das historische Verzeichnis. Bereits dort aufgef�
 - [Runestone – Tree Traversals](https://runestone.academy/ns/books/published/pythonds3/Trees/TreeTraversals.html) · M11-L2: 6.8 · Zuletzt abgerufen: 2026-11-24 · Inhaltlich geprüft: 2026-11-24 · [M11-L2](30-M11-L02.md#S8)
 - [Universität Marburg – Technical Computer Science, Part 2, Chapter 2](https://www.mathematik.uni-marburg.de/~thormae/lectures/ti1/ti_2_2_eng_web.html) · M12-L1: Two’s Complement; overflow · Zuletzt abgerufen: 2026-11-24 · Inhaltlich geprüft: 2026-11-24 · [M12-L1](30-M12-L01.md#S8)
 - [Yale University – CS 2000: Computer Architecture](https://zoo.cs.yale.edu/classes/cs200/lectures/Architecture.html) · M12-L2: Computer Architecture I and III; fetch/decode/execute and indirect addressing · Zuletzt abgerufen: 2026-11-24 · Inhaltlich geprüft: 2026-11-24 · [M12-L2](30-M12-L02.md#S8)
+
+## Ergänzende Fachquellen der Einführung {#S4}
+
+- [Computer History Museum – Timeline of Computer History: Computers](https://www.computerhistory.org/timeline/computers/) · Manchester Baby (1948); gespeicherte Programme · Zuletzt abgerufen: 2026-11-29 · Inhaltlich geprüft: 2026-11-29 · [Einführung](10-Introduction.md)
+- [Computer History Museum – Timeline of Computer History: Networking & The Web](https://www.computerhistory.org/timeline/networking-the-web/) · ARPANET (1969); Vernetzung unterschiedlicher Rechner · Zuletzt abgerufen: 2026-11-29 · Inhaltlich geprüft: 2026-11-29 · [Einführung](10-Introduction.md)
+- [Computer Science Teachers Association – About the Standards](https://csteachers.org/pk12standards/about/) · Enduring Priorities und Emerging Priorities; Fachgrundlagen, Arbeitsweisen, KI und Verantwortung · Zuletzt abgerufen: 2026-11-29 · Inhaltlich geprüft: 2026-11-29 · [Einführung](10-Introduction.md)
+- [W3C Web Accessibility Initiative – Introduction to Web Accessibility](https://www.w3.org/WAI/fundamentals/accessibility-intro/) · What is Web Accessibility; Zugang und menschenbezogener Entwurf · Zuletzt abgerufen: 2026-11-29 · Inhaltlich geprüft: 2026-11-29 · [Einführung](10-Introduction.md)
